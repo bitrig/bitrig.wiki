@@ -22,9 +22,9 @@ Bitrig uses [http://www.git-scm.org git] as it's main version control system.
 Please visit our [[git tips and tricks page]] for more details.
 
 Currently Bitrig is comprised of three distinct repositories,
-* '''bitrig-ports.git''' - The ports respository.
-* '''bitrig-xenocara.git''' - The Xorg/Xenocara respository.
 * '''bitrig.git''' - The base system repository.
+* '''bitrig-xenocara.git''' - The Xorg/Xenocara respository.
+* '''bitrig-ports.git''' - The ports respository.
 
 Anonymous access is possible via using the following clone examples:
 
