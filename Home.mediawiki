@@ -36,7 +36,7 @@ git clone https://github.com/bitrig/bitrig-ports.git
 
 '''Snapshot releases'''
 
-For more information see the [[Snapshot]] page.
+For more information see the [[snapshot]] page.
 
 '''Known issues'''
 
