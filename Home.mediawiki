@@ -40,7 +40,7 @@ For more information see the [[snapshots]] page.
 
 '''Known issues'''
 
-We are fighting a couple of issues as of now and that list can be seen on the [[current issues page]].
+We are fighting a couple of issues as of now and that list can be seen on the [https://github.com/bitrig/bitrig/issues current issues page].
 
 == Support Us ==
 Bitrig is currently financed through its developers.  Colocation, bandwidth, hardware, etc all cost money to keep Bitrig running.  If you'd like to help Bitrig, please consider a monetary donation:
