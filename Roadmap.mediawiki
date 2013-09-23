@@ -1,0 +1,73 @@
+'''Urgent to-do'''
+{| class="wikitable"
+| Item
+| Description
+| Comments
+|-
+| <del>Logo</del>
+| <del>Replace all OpenBSD logos from distribution</del>
+| Completed
+|}
+
+'''Long term roadmap'''
+{| class="wikitable"
+| Item
+| Description
+| Comments
+|-
+| <del>Change OS name to Bitrig</del>
+| <del>update configure scripts in tons of ports</del>
+| Completed
+|-
+| <del>llvm/clang support</del>
+| <del>Kernel, userland, and xenocara compiled with clang</del>
+| Completed
+|-
+| [http://en.wikipedia.org/wiki/Kernel-based_Virtual_Machine KVM] support
+| Add kernel and user space changes to support KVM
+|
+|-
+| <del>[http://netbsd.gw.com/cgi-bin/man-cgi?wapbl++NetBSD-current WAPBL] support</del>
+| <del>Add a journaling filesystem</del>
+| Completed
+|-
+| ARM support
+| Add support for beagle and panda board
+| In progress, we have a booting board that is almost compiling itself
+|-
+| Fine grained MP
+| Get rid of biglock
+|
+|-
+| [http://www.netbsd.org/docs/puffs/ FUSE/puffs] support
+| Add kernel and user space pieces to support FUSE functionality.
+|
+|-
+| Support latest GNU binutils ld
+| Port latest GNU binutils ld in order to get things like gold and LTO
+| Basically done but we need to re-enable w^x
+|-
+| <del>Port latest gdb to bitrig</del>
+| <del>Port latest GNU gdb in order to fix frequent crashes on current version.  This requires a bump in bfd.</del>
+| Completed
+|-
+| Port [http://libcxx.llvm.org libc++] to Bitrig
+| In order to remove need for libstdc++
+| In progress.  Pending on libc xlocale port from FreeBSD
+|-
+| <del>Port [http://compiler-rt.llvm.org compiler-rt] to Bitrig</del>
+| <del>In order to remove need for libgcc.a</del>
+| Completed
+|-
+| Port [http://code.google.com/p/address-sanitizer/ address-sanitizer] to Bitrig
+| Adds additional protection for built-in compiler functions
+| Part of compiler-rt
+|-
+| <del>Port [http://sourceforge.net/apps/trac/elftoolchain/ elftoolchain] to Bitrig</del>
+| <del>Replace old GNU tools</del>
+| Porting complete but not flipped yet
+|-
+| -Wpointer-arith cleanup 
+| Remove all -Wpointer-arith warnings by removing pointer arith on void *
+|
+|}
