@@ -5,7 +5,7 @@ Snapshots are currently built from master branch sources, every week on Sunday (
 Currently, there are two mirrors serving snapshots via HTTP.
 
 ; Chicago, IL, USA
-[http://mirror2.us.bitrig.org]
+[http://mirror2.us.bitrig.org/pub/bitrig/]
 
 ; Harrisonburg, VA, USA
 [http://mirror.jmu.edu/pub/bitrig/]<br>
