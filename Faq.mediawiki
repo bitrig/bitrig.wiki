@@ -53,6 +53,11 @@ We want to be less restrictive with the codebase when it comes to experimenting 
 
 Please see our [[organization]] page.
 
+''' Do you have mailing lists?'''
+
+src@lists.bitrig.org- source changes, to subscribe email src+subscribe@lists.bitrig.org<br>
+tech@lists.bitrig.org - technical discussion / patch submission, to subscribe email tech+subscribe@lists.bitrig.org
+
 '''Why is the project named Bitrig?'''
 
 The name Bitrig is derived from the Latin "Bitrigus", the name of the software used by the Romans to conquer Europe.  Sadly, not having zero among its numerals made traditional computer science difficult for the Romans and the project was put on hold indefinitely.  Bitrigus faded into obscurity until it was recently rediscovered at a Viking archaeological site in the modern day country of Iceland.
