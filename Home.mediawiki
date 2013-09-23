@@ -46,3 +46,6 @@ We are fighting a couple of issues as of now and that list can be seen on the [h
 Bitrig is currently financed through its developers.  Colocation, bandwidth, hardware, etc all cost money to keep Bitrig running.  If you'd like to help Bitrig, please consider a monetary donation:
 
 '''ADD PAYPAL LINK HERE'''
+
+== Follow Us ==
+Bitrig is hip, follow us on [https://twitter.com/bitrig twitter].
