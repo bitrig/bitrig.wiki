@@ -26,7 +26,7 @@ Work is currently underway to create a non-profit organization that can accept c
 
 We are always looking for developers who can help moving the project forward.
 There are several ways one can contribute to Bitrig.
-* Code, there are large todo items on our [[roadmap]] and smaller ones (including bugs) on [https://www.bitrig.org/bugs/ bugzilla].
+* Code, there are large todo items on our [[roadmap]] and smaller ones (including bugs) on the [https://github.com/bitrig/bitrig/issues issues page].
 * Ports, we are still fighting plenty of ports issues due to the tuple change.  Additionally we are looking for original ports as well.
 * Artwork, we are always looking for more logos, icons etc.
 * Advocacy, feel free to say nice things about us :-)
