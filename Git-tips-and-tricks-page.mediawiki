@@ -3,7 +3,7 @@
 '''Clone with commit access'''
   git clone git.bitrig.org:/git/bitrig.git
 '''Clone without commit access'''
-  Please see our [https://www.github.com/bitrig github] page.
+  Please see our [[github|https://www.github.com/bitrig]] page.
 '''Updating a local tree'''
 
 When updating the local tree one '''MUST''' use rebase!
