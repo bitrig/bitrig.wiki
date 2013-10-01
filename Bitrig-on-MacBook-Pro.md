@@ -89,7 +89,11 @@ during this stage.  This is normal!  Reboot the machine and let the encryption
 process complete.
 
 Once the encryption is complete launch Terminal and run:
+
+```
 sudo gdisk /dev/disk0
+```
+
 Type your password followed by p<enter>.  This should print the partition
 table.  The one we are interested in is the Bitrig one.  This is most likely
 type FFFF.  The ones to ignore are the EFI partition (type EF00), the OSX
@@ -109,11 +113,14 @@ question).  Once you get to the Bitrig partition change the type to A6 and
 answer y to the bootable question.
 
 Here is how my partition table ended up looking:
+
+```
 Number  Start (sector)    End (sector)  Size       Code  Name
    1              40          409639   200.0 MiB   EF00  EFI System Partition
    2          409640       487554231   232.3 GiB   AF05  OSX
    3       487554232       488823775   619.9 MiB   AB00  Recovery HD
    4       488824832       977104895   232.8 GiB   0700  BOOTCAMP
+```
 
 If this all looks good then hit w<enter> to write the new partition table and
 quit the app.
@@ -124,7 +131,11 @@ POST.  Do note that I had to run the gdisk step twice, for some reason it did
 not take the first time around.
 
 If you want to boot Bitrig by default type this command in Terminal:
+
+```
 sudo /usr/sbin/bless --device /dev/disk0s4 --setBoot --legacy
+```
+
 Note that my Bitrig partition is 4, hence the s4 part of the previous command!
 
 ## Bonus step:
@@ -136,18 +147,27 @@ your disk.  For now just create the default disk.  Finish the installation of
 the VM normally.
 
 Find the directory where your VM was created.  In my case it was:
-/Users/marco/Documents/Virtual Machines.localized/Bitrig.vmwarevm
+`/Users/marco/Documents/Virtual Machines.localized/Bitrig.vmwarevm`
 
 You'll see a bunch of "Virtual Disk" files, we'll kill those shortly.  First we
 need to create a virtual disk that is backed by a real partition.
 Here is the example command I ran:
+
+```
 /Applications/VMware\ Fusion.app/Contents/Library/vmware-rawdiskCreator create /dev/disk0 4 disk lsilogic
+```
+
 The command help is as follows:
+
+```
 vmware-rawdiskCreator create <diskDev> <partNums> <virtDiskPath> <adapterType>
+```
+
 Note how I plugged 4 in there since that is my Bitrig partition.
 
 Edit the .vmx file to change the disk name to the newly created vdsk.  Here is
 the diff on my machine:
+```
 --- Bitrig.vmx.save     2013-09-30 14:08:11.000000000 -0500
 +++ Bitrig.vmx  2013-10-01 11:36:23.000000000 -0500
 @@ -7,7 +7,7 @@ sata0.present = "TRUE"
@@ -159,6 +179,7 @@ the diff on my machine:
  sata0:1.present = "TRUE"
  sata0:1.autodetect = "TRUE"
  sata0:1.deviceType = "cdrom-raw"
+```
 
  At this point you can start the VM and it should boot into Bitrig.
 
