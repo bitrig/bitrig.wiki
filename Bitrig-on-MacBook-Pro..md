@@ -17,7 +17,7 @@ My goals were as follows in order of importance:
 
 All these goals seperately are pretty simple; however the combo proved to be a
 bit more complicated.  The guiding doc for this became jcs' outstanding guide
-and lots of googling + good ol' farting around.
+(https://gist.github.com/jcs/5573685) and lots of googling + good ol' farting around.
 
 Pre requisites:
 Install OSX on a single partition.  This is important because bootcamp
