@@ -33,7 +33,7 @@ There are several ways one can contribute to Bitrig.
 
 '''Where did Bitrig come from?'''
 
-Bitrig was forked from [[http://www.openbsd.org OpenBSD]].
+Bitrig was forked from [http://www.openbsd.org/ OpenBSD].
 
 '''Why did you fork OpenBSD?'''
 
