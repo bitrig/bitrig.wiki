@@ -19,7 +19,7 @@ All these goals seperately are pretty simple; however the combo proved to be a
 bit more complicated.  The guiding doc for this became jcs' outstanding guide
 (https://gist.github.com/jcs/5573685) and lots of googling + good ol' farting around.
 
-Pre requisites:
+## Pre requisites:
 Install OSX on a single partition.  This is important because bootcamp
 Assistant will only run in this particular configuration.  If you do have
 multiple partitions, which is fine, realize that Bootcamp Assistant is going to
@@ -36,28 +36,28 @@ DISABLED and that the drive is fully decrypted before starting the process.
 * Bootable Bitrig media.  I used a USB CD player with the cd01.iso image.
 * gdisk from http://www.rodsbooks.com/gdisk
 
-Step 1:
+## Step 1:
 Boot the machine in Recovery Mode (press and hold command-r when the machine
 chimes).  Launch Disk Utility and verify/repair the disk you intend to install
 on.  This may sound silly but might save you a couple of reboots.
 
-Step 2:
+## Step 2:
 Bootcamp Assistant at this point will generate a bootable Windows USB stick.
 Just wait this step out.  Run the Bootcamp Assistant and slice the disk however
 way you like.  I split my disk in half.  Reboot machine when prompted while
 leaving the USB stick in there.
 
-Step 3:
+## Step 3:
 Format the BOOTCAMP partition and install Windows as normal.  I let this go all
 the way to see how Windows looks on retina.  It wasn't very good 
 
-Step 4:
+## Step 4:
 Test the current dual boot setup by rebooting and press and hold the option key
 when the machine chimes.  At this point Windows and OSX should show up as boot
 options and you can select whichever one you want.  Do boot both OS' to make
 sure we are in good shape.
 
-Step 5:
+## Step 5:
 This is the step where we install Bitrig over the Windows partition.  Grab
 bootable media of sorts, I burned the cd01.iso to a CD and attached a USB CD
 player to my machine.  Some people have said to have gotten this to work using
@@ -82,7 +82,7 @@ Finish the installation as normal and reboot.  This should take you back to a
 happy Bitrig installation.  I also rebooted back into OSX to make sure
 everything is still happy and step 6 also is an OSX step.
 
-Step 6.
+## Step 6:
 Boot into OSX and in the system settings enable FileVault2.  This step will
 require a reboot and note that the Bitrig installation seems to disappear
 during this stage.  This is normal!  Reboot the machine and let the encryption
@@ -127,7 +127,8 @@ If you want to boot Bitrig by default type this command in Terminal:
 sudo /usr/sbin/bless --device /dev/disk0s4 --setBoot --legacy
 Note that my Bitrig partition is 4, hence the s4 part of the previous command!
 
-Bonus step, making this all work in VMware Fusion.
+## Bonus step:
+Making this all work in VMware Fusion.
 For some reason Fusion GUI does not allow the selection of partitions for its
 virtual disks.  This is silly and there are command line tools for this.  So
 create a new virtual machine (I used type "Other 64 bit") and select SCSI for
