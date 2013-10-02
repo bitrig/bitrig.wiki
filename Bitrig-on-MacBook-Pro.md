@@ -10,7 +10,7 @@ subtle gotchas along the way.
 
 My goals were as follows in order of importance:
 * Native Bitrig installation
-* Native retina resolution in X
+* Native retina resolution in X (this means buy a machine with Intel graphics and not the NVIDIA garbage!)
 * Encrypted /home on bitrig
 * Fully encrypted OSX partition
 * Virtual machine that runs the native Bitrig image when in OSX
