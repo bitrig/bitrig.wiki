@@ -33,7 +33,7 @@ There are several ways one can contribute to Bitrig.
 
 '''Is there a tips & tricks page?'''
 
-[https://github.com/bitrig/bitrig/tips_and_tricks Yes there is!]
+[https://github.com/bitrig/bitrig/wiki/Bitrig-on-MacBook-Pro Yes there is!]
 
 '''Where did Bitrig come from?'''
 
