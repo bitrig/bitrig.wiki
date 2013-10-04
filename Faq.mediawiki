@@ -31,6 +31,10 @@ There are several ways one can contribute to Bitrig.
 * Artwork, we are always looking for more logos, icons etc.
 * Advocacy, feel free to say nice things about us :-)
 
+'''Is there a tips & tricks page?'''
+
+[https://github.com/bitrig/bitrig/tips_and_tricks Yes there is!]
+
 '''Where did Bitrig come from?'''
 
 Bitrig was forked from [http://www.openbsd.org/ OpenBSD].
