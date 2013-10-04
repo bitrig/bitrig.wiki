@@ -1,1 +1,1 @@
-* [https://github.com/bitrig/bitrig/wiki/Bitrig-on-MacBook-Pro Macbook Pro Install guide]
+* [Macbook Pro install guide](https://github.com/bitrig/bitrig/wiki/Bitrig-on-MacBook-Pro)
