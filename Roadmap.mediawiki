@@ -4,9 +4,6 @@
 | Description
 | Comments
 |-
-| <del>Logo</del>
-| <del>Replace all OpenBSD logos from distribution</del>
-| Completed
 |}
 
 '''Long term roadmap'''
@@ -18,10 +15,6 @@
 | [http://en.wikipedia.org/wiki/Kernel-based_Virtual_Machine KVM] support
 | Add kernel and user space changes to support KVM
 |
-|-
-| <del>[http://netbsd.gw.com/cgi-bin/man-cgi?wapbl++NetBSD-current WAPBL] support</del>
-| <del>Add a journaling filesystem</del>
-| Completed
 |-
 | ARM support
 | Add support for beagle and panda board
