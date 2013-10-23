@@ -15,14 +15,6 @@
 | Description
 | Comments
 |-
-| <del>Change OS name to Bitrig</del>
-| <del>update configure scripts in tons of ports</del>
-| Completed
-|-
-| <del>llvm/clang support</del>
-| <del>Kernel, userland, and xenocara compiled with clang</del>
-| Completed
-|-
 | [http://en.wikipedia.org/wiki/Kernel-based_Virtual_Machine KVM] support
 | Add kernel and user space changes to support KVM
 |
