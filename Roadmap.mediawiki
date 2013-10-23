@@ -32,17 +32,9 @@
 | Port latest GNU binutils ld in order to get things like gold and LTO
 | Basically done but we need to re-enable w^x
 |-
-| <del>Port latest gdb to bitrig</del>
-| <del>Port latest GNU gdb in order to fix frequent crashes on current version.  This requires a bump in bfd.</del>
-| Completed
-|-
 | Port [http://libcxx.llvm.org libc++] to Bitrig
 | In order to remove need for libstdc++
 | In progress.  Pending on libc xlocale port from FreeBSD
-|-
-| <del>Port [http://compiler-rt.llvm.org compiler-rt] to Bitrig</del>
-| <del>In order to remove need for libgcc.a</del>
-| Completed
 |-
 | Port [http://code.google.com/p/address-sanitizer/ address-sanitizer] to Bitrig
 | Adds additional protection for built-in compiler functions
