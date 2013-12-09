@@ -3,6 +3,8 @@ We hang out in channel #bitrig and handle all sorts of queries there.<br>
 
 Please see [http://www.oftc.net/NickServ/CertFP/ NickServ] for registering your nick and using a certificate to authenticate if you wish.
 
+If you require SSL verification, you can get the certificate from the [http://www.oftc.net OFTC] website.
+
 Sample IRSSI configuration
 <pre>
 servers = (
@@ -12,7 +14,7 @@ servers = (
   port = "6697";
   use_ssl = "yes";
   ssl_verify = "yes";
-  ssl_cafile = "~/.irssi/certs/oftc.pem"; 
+  ssl_cafile = "~/.irssi/certs/spi-cacert.crt"; 
   autoconnect = "yes";
  }
 );
