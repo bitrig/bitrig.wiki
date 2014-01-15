@@ -20,7 +20,7 @@
 |
 |-
 | [https://github.com/bitrig/bitrig/issues/9 xhci support]
-| Port xhci from FreeBSD or NetBSD
+| Port xHCI from FreeBSD or NetBSD
 |
 |-
 | [https://github.com/bitrig/bitrig/issues/10 EFI support]
