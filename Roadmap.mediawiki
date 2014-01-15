@@ -28,9 +28,9 @@
 | Get rid of biglock
 |
 |-
-| [http://www.netbsd.org/docs/puffs/ FUSE/puffs] support
-| Add kernel and user space pieces to support FUSE functionality.
-|
+| <del>[http://www.netbsd.org/docs/puffs/ FUSE/puffs] support</del>
+| <del>Add kernel and user space pieces to support FUSE functionality.</del>
+| Complete
 |-
 | Support latest GNU binutils ld
 | Port latest GNU binutils ld in order to get things like gold and LTO
