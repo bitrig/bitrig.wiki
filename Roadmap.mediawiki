@@ -15,7 +15,7 @@
 | We should be able to use all cores on newer boards
 | In progress, we're nearly there, but there are some cache coherency problems
 |-
-| Fine grained MP
+| [https://github.com/bitrig/bitrig/issues/11 Fine grained MP]
 | Get rid of biglock
 | In progress, branch thrint. We replaced IPL levels with critical section, run interrupt handler in threads. Now we can make big lock a token. Soon, we can enable kernel preemption.
 |-
