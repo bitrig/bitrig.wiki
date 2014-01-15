@@ -19,7 +19,7 @@
 | Add kernel and user space changes to support KVM
 |
 |-
-| [https://github.com/bitrig/bitrig/issues/9 xhci support]
+| [https://github.com/bitrig/bitrig/issues/9 xHCI support]
 | Port xHCI from FreeBSD or NetBSD
 |
 |-
