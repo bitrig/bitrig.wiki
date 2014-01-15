@@ -3,10 +3,6 @@
 | Description
 | Comments
 |-
-| [http://en.wikipedia.org/wiki/Kernel-based_Virtual_Machine KVM] support
-| Add kernel and user space changes to support KVM
-|
-|-
 | ARM support
 | Add support for various boards
 | In progress, we're just finishing implementing a proper compiler toolchain for it
@@ -19,9 +15,13 @@
 | Get rid of biglock
 | In progress, branch thrint. We replaced IPL levels with critical section, run interrupt handler in threads. Now we can make big lock a token. Soon, we can enable kernel preemption.
 |-
-| <del>[http://www.netbsd.org/docs/puffs/ FUSE/puffs] support</del>
-| <del>Add kernel and user space pieces to support FUSE functionality.</del>
-| Complete
+| [http://en.wikipedia.org/wiki/Kernel-based_Virtual_Machine KVM] support
+| Add kernel and user space changes to support KVM
+|
+|-
+| [https://github.com/bitrig/bitrig/issues/9 xhci support]
+|
+|
 |-
 | Support latest GNU binutils ld
 | Port latest GNU binutils ld in order to get things like gold and LTO
@@ -39,7 +39,11 @@
 | <del>Replace old GNU tools</del>
 | Porting complete but not flipped yet
 |-
-| -Wpointer-arith cleanup 
-| Remove all -Wpointer-arith warnings by removing pointer arith on void *
-|
+| <del>[http://www.netbsd.org/docs/puffs/ FUSE/puffs] support</del>
+| <del>Add kernel and user space pieces to support FUSE functionality.</del>
+| Complete
+|-
+| <del>-Wpointer-arith cleanup</del>
+| <del>Remove all -Wpointer-arith warnings by removing pointer arith on void *</del>
+| Complete
 |}
