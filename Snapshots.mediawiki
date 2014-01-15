@@ -32,4 +32,4 @@ Something that might suprise BSD users is the fact that by default, Bitrig does 
 * Managing the new dependencies introduced by using LLVM as the system compiler is much easier using the ports infrastructure than importing it into base
 * By keeping the build toolchain outside of base it is not necessary to worry about the license on the toolchain components
 
-For further information about the toolchain and getting started with Bitrig development see the [[current issues page]].
+For further information about the toolchain and getting started with Bitrig development see the [https://github.com/bitrig/bitrig/issues current issues page].
