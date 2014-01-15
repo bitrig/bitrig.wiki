@@ -17,12 +17,12 @@
 |
 |-
 | ARM support
-| Add support for beagle and panda board
-| In progress, we have a booting board that is almost compiling itself
+| Add support for various boards
+| In progress, we're just finishing implementing a proper compiler toolchain for it
 |-
 | ARM MP support
 | We should be able to use all cores on newer boards
-| In progress. We're nearly there, but there are some cache coherency problems.
+| In progress, we're nearly there, but there are some cache coherency problems
 |-
 | Fine grained MP
 | Get rid of biglock
