@@ -20,7 +20,11 @@
 |
 |-
 | [https://github.com/bitrig/bitrig/issues/9 xhci support]
+| Port xhci from FreeBSD or NetBSD
 |
+|-
+| [https://github.com/bitrig/bitrig/issues/10 EFI support]
+| Implement EFI boot support
 |
 |-
 | Support latest GNU binutils ld
