@@ -11,6 +11,9 @@ Currently, there are two mirrors serving snapshots via HTTP.
 [http://mirror.jmu.edu/pub/bitrig/]<br>
 [ftp://mirror.jmu.edu/pub/bitrig/]
 
+; Norway
+[http://bitrig.antarctica.no/]
+
 === Mirror Hierarchy ===
 All Bitrig mirrors have the same hierarchy, with '''pub/bitrig/''' being the top level directory.
 The layout is roughly as follows:
