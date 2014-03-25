@@ -3,7 +3,7 @@
 '''What is Bitrig's goal?'''
 
 Bitrig wants to foster an open source community with the goal of creating an operating system that is free and fun to work on.  
-We want to leverage other open source projects while being an active participant those communities.
+We want to leverage other open source projects while being an active participant in those communities.
 
 * Target actively developing hardware only.  Legacy platforms are fun to hack on however we are trying to go along with new trends.
 * Make the base system as small as possible in order to be able to run on embedded systems.
