@@ -19,10 +19,6 @@
 | Add kernel and user space changes to support KVM
 |
 |-
-| [https://github.com/bitrig/bitrig/issues/9 xHCI support]
-| Port xHCI from FreeBSD or NetBSD
-|
-|-
 | [https://github.com/bitrig/bitrig/issues/10 EFI support]
 | Implement EFI boot support
 |
