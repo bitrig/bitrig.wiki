@@ -29,7 +29,7 @@
 |-
 | Port [http://libcxx.llvm.org libc++] to Bitrig
 | In order to remove need for libstdc++
-| In progress.  Currently being tested and will soon be finished.
+| Done
 |-
 | Port [http://code.google.com/p/address-sanitizer/ address-sanitizer] to Bitrig
 | Adds additional protection for built-in compiler functions
