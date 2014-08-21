@@ -47,11 +47,11 @@ We want to be less restrictive with the codebase when it comes to experimenting 
 
 '''What is different from OpenBSD?'''
 
-1. Architectures. Bitrig only supports current architectures, specifically, i386 and amd64. Support is planned for arm devices. We are not opposed to supporting other architectures, but our development efforts are directed towards modernization, not supporting old hardware.
+1. Architectures. Bitrig only supports current architectures, specifically, amd64 and armv7. We are not opposed to supporting other architectures, but our development efforts are directed towards modernization, not supporting old hardware.
 
-2. Compiler + toolchain. Bitrig is currently based on LLVM's clang 3.1, which provides performance gains over gcc 4.2 for both C and C++ code, and the latest GNU toolchain.
+2. Compiler + toolchain. Bitrig is currently based on LLVM's clang 3.3, which provides performance gains over gcc 4.2 for both C and C++ code, and the latest GNU toolchain.
 
-3. New features planned, such as support for virtualization and journaling. As computers scale up in processor power and disk size, these technologies are increasingly useful.
+3. New features planned, such as support for virtualization. As computers scale up in processor power, that technology is increasingly useful.
 
 '''How is Bitrig organized?'''
 
