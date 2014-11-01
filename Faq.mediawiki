@@ -10,8 +10,6 @@ We want to leverage other open source projects while being an active participant
 * Use social networks to disseminate information and news.
 * Become an incubator for students who wish to contribute via GSoC and internships.
 * Be a commercially friendly code base by using BSD or ISC licenses where possible.
-* We are aiming to have long lived releases and paid for maintenance (this process is still being defined).
-* Do a major release every year with a quarterly RC (Release Candidate).  Snapshots will be provided throughout the year as well.
 
 '''Do you have a roadmap?'''
 
@@ -20,7 +18,7 @@ Yes we do! Please see our [[roadmap]] page.
 '''Where is Bitrig located?'''
 
 Bitrig's foundation is based out of Iceland.
-Work is currently underway to create a non-profit organization that can accept charitable donations in the USA as well.
+Work is currently underway to create a non-profit organization that can accept charitable donations.
 
 '''How do I contribute to Bitrig?'''
 
@@ -49,7 +47,7 @@ We want to be less restrictive with the codebase when it comes to experimenting 
 
 1. Architectures. Bitrig only supports current architectures, specifically, amd64 and armv7. We are not opposed to supporting other architectures, but our development efforts are directed towards modernization, not supporting old hardware.
 
-2. Compiler + toolchain. Bitrig is currently based on LLVM's clang 3.3, which provides performance gains over gcc 4.2 for both C and C++ code, and the latest GNU toolchain.
+2. Compiler + toolchain. Bitrig is currently based on LLVM's clang 3.4, which provides performance gains over gcc 4.2 for both C and C++ code, and the latest GNU toolchain.
 
 3. New features planned, such as support for virtualization. As computers scale up in processor power, that technology is increasingly useful.
 
