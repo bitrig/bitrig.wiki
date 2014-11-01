@@ -35,8 +35,8 @@
 | Adds additional protection for built-in compiler functions
 | Part of compiler-rt
 |-
-| <del>Port [http://sourceforge.net/apps/trac/elftoolchain/ elftoolchain] to Bitrig</del>
-| <del>Replace old GNU tools</del>
+| Port [http://sourceforge.net/apps/trac/elftoolchain/ elftoolchain] to Bitrig
+| Replace old GNU tools
 | Porting complete but not flipped yet
 |-
 | <del>[http://www.netbsd.org/docs/puffs/ FUSE/puffs] support</del>
