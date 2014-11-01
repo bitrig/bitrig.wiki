@@ -3,9 +3,9 @@
 | Description
 | Comments
 |-
-| ARM support
-| Add support for various boards
-| In progress, we're just finishing implementing a proper compiler toolchain for it
+| <del>ARM support</del>
+| <del>Add support for various boards</del>
+| Complete
 |-
 | [https://github.com/bitrig/bitrig/issues/12 ARM MP support]
 | We should be able to use all cores on newer boards
