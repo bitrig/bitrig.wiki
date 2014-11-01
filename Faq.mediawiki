@@ -51,10 +51,6 @@ We want to be less restrictive with the codebase when it comes to experimenting 
 
 3. New features planned, such as support for virtualization. As computers scale up in processor power, that technology is increasingly useful.
 
-'''How is Bitrig organized?'''
-
-Please see our [[organization]] page.
-
 ''' Do you have mailing lists?'''
 
 src@lists.bitrig.org- source changes, to subscribe email src+subscribe@lists.bitrig.org<br>
