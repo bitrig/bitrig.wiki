@@ -25,7 +25,7 @@
 |-
 | Support latest GNU binutils ld
 | Port latest GNU binutils ld in order to get things like gold and LTO
-| Basically done but we need to re-enable w^x
+| Basically done but not flipped yet as we need to re-enable w^x
 |-
 | <del>Port [http://libcxx.llvm.org libc++] to Bitrig</del>
 | <del>In order to remove need for libstdc++</del>
