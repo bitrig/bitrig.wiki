@@ -47,7 +47,7 @@ We want to be less restrictive with the codebase when it comes to experimenting 
 
 1. Architectures. Bitrig only supports current architectures, specifically, amd64 and armv7. We are not opposed to supporting other architectures, but our development efforts are directed towards modernization, not supporting old hardware.
 
-2. Compiler + toolchain. Bitrig is currently based on LLVM's clang 3.4, which provides performance gains over gcc 4.2 for both C and C++ code, and the latest GNU toolchain.
+2. Compiler + toolchain. Bitrig is currently based on LLVM's clang 3.4, which provides performance gains over gcc 4.2 for both C and C++ code.
 
 3. New features planned, such as support for virtualization. As computers scale up in processor power, that technology is increasingly useful.
 
