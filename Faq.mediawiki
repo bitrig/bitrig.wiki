@@ -6,7 +6,6 @@ Bitrig wants to foster an open source community with the goal of creating an ope
 We want to leverage other open source projects while being an active participant in those communities.
 
 * Target actively developing hardware only.  Legacy platforms are fun to hack on however we are trying to go along with new trends.
-* Make the base system as small as possible in order to be able to run on embedded systems.
 * Use social networks to disseminate information and news.
 * Become an incubator for students who wish to contribute via GSoC and internships.
 * Be a commercially friendly code base by using BSD or ISC licenses where possible.
