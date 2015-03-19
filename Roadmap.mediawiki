@@ -15,8 +15,8 @@
 | Get rid of biglock
 | In progress, branch smpns. We replaced IPL levels with critical section, run interrupt handler in threads. biglock is now a turnstile exclusive lock.
 |-
-| [https://github.com/bitrig/bitrig/issues/13 KVM support]
-| Add kernel and user space changes to support KVM
+| [https://github.com/bitrig/bitrig/issues/13 Virtualization support]
+| Add kernel and user space changes to support hardware virtualization
 |
 |-
 | [https://github.com/bitrig/bitrig/issues/10 EFI support]
