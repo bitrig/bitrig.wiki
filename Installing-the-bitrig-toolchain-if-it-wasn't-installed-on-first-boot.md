@@ -4,8 +4,6 @@ The Bitrig toolchain, among other things, includes llvm/clang, a compiler. While
 
 Assuming that you have exported your PKG_PATH variable, then just run the following commands:
 
-`pkg_add -m bitrig-gcclibs`
-
 `pkg_add -m bitrig-binutils`
 
 `pkg_add -m bitrig-syscomp`
@@ -15,8 +13,6 @@ Assuming that you have exported your PKG_PATH variable, then just run the follow
 To install without an internet connection, you will need to download not only the above packages, but also their dependencies. Then, you will have to transfer them to your computer somehow (on a USB stick, for example). You will need to download the following packages:
 
 * bitrig-binutils
-* bitrig-gcc
-* bitrig-gcclibs
 * bitrig-gdb
 * bitrig-llvm
 * bitrig-syscomp
