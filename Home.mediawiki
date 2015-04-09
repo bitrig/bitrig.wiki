@@ -14,7 +14,7 @@ The plan is to have something available for public consumption soon.
 We currently do have [[snapshots]] available.
 
 If you are interested in hacking on an OS please come talk to us on [[IRC]].
-We hang out at #bitrig on irc.mindcry.org.
+We hang out at #bitrig on irc.oftc.net.
 
 '''Source trees'''
 
