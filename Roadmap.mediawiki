@@ -59,7 +59,11 @@
 | Import lld linker
 | TBD
 |-
-| Add nbd support
+| Add nbd
 | Implement ndb kernel support
+| In progress
+|-
+| Add xnbd
+| Add userland xnbd port
 | In progress
 |}
