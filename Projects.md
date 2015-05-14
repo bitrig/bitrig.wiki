@@ -9,14 +9,12 @@ great project so take your pick:
 * 802.11n FreeBSD driver imports
 
 Mentors: 
-- Marco Peereboom (marco@bitrig.org)
-- Patrick Wild (patrick@bitrig.org)
+- Marco Peereboom 
+- Patrick Wild 
 
 In coordination with: [Adrian Chadd](https://wiki.freebsd.org/AdrianChadd) from FreeBSD Project in order to leverage a common code base between FreeBSD , DragonFlyBSD and Bitrig
 
-If you have questions concerning the existing projects you can contact: 
-
-Team (team@bitig.org) 
+If you have questions concerning the existing projects you can contact the team at: bitrig@bitig.org 
 
 or join [IRC](https://github.com/bitrig/bitrig/wiki/Irc) to talk to us:
 
