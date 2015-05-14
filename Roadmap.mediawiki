@@ -56,6 +56,6 @@
 | TBD
 | -
 | Add lld
-| 
+| Import lld linker
 | TBD
 |}
