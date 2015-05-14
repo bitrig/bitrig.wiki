@@ -2,9 +2,18 @@
 
 We provide mentoring and have many great projects to work on.
 
+# Contributing
+
+## Developers
+
+If you are a developers and you want to contribute to Bitrig, just join IRC (see below)
+
+## Students
 If you are a student, please ask your teachers, chances are you can even use most of the work you'll do in Bitrig for your school credits too as long as it is not trivial and can be quantified and presented, these are also good opportunities to aquire skills and some real mileage and participate in a great project so take your pick:
 
-# Project Number #1:
+# Projects
+
+## Project Number #1:
 
 * Importing of FreeBSD 802.11 Stack into Bitrig code base
 * 802.11n FreeBSD driver imports
@@ -15,9 +24,13 @@ Mentors:
 
 In coordination with: [Adrian Chadd](https://wiki.freebsd.org/AdrianChadd) from FreeBSD Project in order to leverage a common code base between FreeBSD , DragonFlyBSD and Bitrig
 
+# Contacting the team
+
 If you have questions concerning the existing projects you can contact the team at: bitrig@bitig.org or join us on [IRC](https://github.com/bitrig/bitrig/wiki/Irc):
 
 IRC Network: OFTC
 IRC Channel: #bitrig
+
+# FAQ
 
 Some of your other questions may also already be answered by our [FAQ](https://github.com/bitrig/bitrig/wiki/Faq), please read it.
