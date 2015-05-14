@@ -1,6 +1,6 @@
 Bitrig (http://www.bitrig.org) is looking for developers to join its team
 
-We provide mentoring and have many great projects to work on, chances are you can even use most of the work you would in Bitrig for your school credits too as long as it is not trivial and can be quantified and presented, these are also good opportunities to aquire skills and some real mileage and participate in a 
+We provide mentoring and have many great projects to work on, chances are you can even use most of the work you would do in Bitrig for your school credits too as long as it is not trivial and can be quantified and presented, these are also good opportunities to aquire skills and some real mileage and participate in a 
 great project so take your pick:
 
 # Project Number #1:
