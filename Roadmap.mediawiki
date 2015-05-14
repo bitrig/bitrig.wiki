@@ -46,4 +46,8 @@
 | <del>-Wpointer-arith cleanup</del>
 | <del>Remove all -Wpointer-arith warnings by removing pointer arith on void *</del>
 | Complete
+|-
+| Port FreeBSD 802.11 Stack to Bitrig
+| Import FreeBSD code and modify it in coordination with Adrian Chadd's
+| TBD
 |}
