@@ -14,11 +14,9 @@ Mentors:
 
 In coordination with: [Adrian Chadd](https://wiki.freebsd.org/AdrianChadd) from FreeBSD Project in order to leverage a common code base between FreeBSD , DragonFlyBSD and Bitrig
 
-If you have questions concerning the existing projects you can contact the team at: bitrig@bitig.org 
-
-or join [IRC](https://github.com/bitrig/bitrig/wiki/Irc) to talk to us:
+If you have questions concerning the existing projects you can contact the team at: bitrig@bitig.org or join us on [IRC](https://github.com/bitrig/bitrig/wiki/Irc):
 
 IRC Network: OFTC
 IRC Channel: #bitrig
 
-Some of your other questions may already be answered by our [FAQ](https://github.com/bitrig/bitrig/wiki/Faq), please read it.
+Some of your other questions may also already be answered by our [FAQ](https://github.com/bitrig/bitrig/wiki/Faq), please read it.
