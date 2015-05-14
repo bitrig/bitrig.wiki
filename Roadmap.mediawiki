@@ -54,7 +54,7 @@
 | Enable W^X
 | Re-enable W^X
 | TBD
-| -
+|-
 | Add lld
 | Import lld linker
 | TBD
