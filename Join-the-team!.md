@@ -27,8 +27,8 @@ In coordination with: [Adrian Chadd](https://wiki.freebsd.org/AdrianChadd) from 
 
 If you have questions concerning the existing projects you can contact the team at: bitrig@bitig.org or join us on [IRC](https://github.com/bitrig/bitrig/wiki/Irc):
 
-IRC Network: OFTC
-IRC Channel: #bitrig
+> IRC Network: OFTC
+> IRC Channel: #bitrig
 
 ## FAQ
 
