@@ -58,4 +58,8 @@
 | Add lld
 | Import lld linker
 | TBD
+|-
+| Add nbd support
+| Implement ndb kernel support
+| In progress
 |}
