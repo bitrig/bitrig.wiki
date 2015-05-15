@@ -49,7 +49,7 @@
 |-
 | Port FreeBSD 802.11 stack & co to Bitrig
 | Import FreeBSD code and modify it in coordination with Adrian Chadd from FreeBSD Project in order to leverage one code base between FreeBSD, DragonFlyBSD and Bitrig.
-| TBD This will also include importing some drivers for 802.11n hardware, ifconfig , man pages mods, hostapd, wpa-supplicant...
+| TBD
 |-
 | Add lld
 | Import lld linker
