@@ -51,7 +51,7 @@
 | Import FreeBSD code and modify it in coordination with Adrian Chadd from FreeBSD Project in order to leverage one code base between FreeBSD, DragonFlyBSD and Bitrig.
 | TBD
 |-
-| Add lld
+| lld
 | Import lld linker
 | TBD
 |-
