@@ -55,12 +55,12 @@
 | Import lld linker
 | TBD
 |-
-| Add nbd
-| Implement ndb kernel support
+| nbd
+| Implement ndb kernel support.
 | In progress
 |-
-| Add xnbd
-| Add userland xnbd port
+| xnbd
+| Add userland xnbd port for more information https://bitbucket.org/hirofuchi/xnbd/wiki/Home .
 | In progress
 |-
 | pivot_root
