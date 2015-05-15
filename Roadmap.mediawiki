@@ -64,6 +64,8 @@
 | In progress
 |-
 | pivot_root
-| implement pivot_root in Bitrig , more information on pivot_root can be found at http://www.netbsd.org/gallery/presentations/ast/2012_EuroBSDCon/Talk_PivotRoot4BSD.pdf and https://www.youtube.com/watch?v=6itw0i2OHwM
+| implement pivot_root in Bitrig , more information on pivot_root can be found at 
+http://www.netbsd.org/gallery/presentations/ast/2012_EuroBSDCon/Talk_PivotRoot4BSD.pdf 
+and https://www.youtube.com/watch?v=6itw0i2OHwM
 | In progress
 |}
