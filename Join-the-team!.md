@@ -17,7 +17,7 @@ If you are a student, please ask your teachers, chances are you can even use mos
 * Importing of FreeBSD 802.11 stack into Bitrig code base
 * 802.11n FreeBSD driver imports
 
-Mentors: 
+### Mentors: 
 - Marco Peereboom 
 - Patrick Wild 
 
