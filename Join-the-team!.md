@@ -21,7 +21,7 @@ Mentors:
 - Marco Peereboom 
 - Patrick Wild 
 
-In coordination with: [Adrian Chadd](https://wiki.freebsd.org/AdrianChadd) from FreeBSD Project in order to leverage a common code base between FreeBSD , DragonFlyBSD and Bitrig
+In coordination with: [Adrian Chadd](https://wiki.freebsd.org/AdrianChadd) from the [FreeBSD Project](http://www.freebsd.org/) in order to leverage a common code base between FreeBSD , DragonFlyBSD and Bitrig
 
 ## Contacting the team
 
