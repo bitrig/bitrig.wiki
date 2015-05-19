@@ -5,10 +5,10 @@ We provide mentoring and have many great projects to work on.
 
 ## Developers
 
-If you are a developers and you want to contribute to Bitrig, just join us on IRC (see below)
+If you are a developers and you want to contribute to [Bitrig](http://www.bitrig.org/), just join us on IRC (see below)
 
 ## Students
-If you are a student, please ask your teachers, chances are you can even use most of the work you'll do in Bitrig for your school credits too as long as it is not trivial and can be quantified and presented, these are also good opportunities to aquire skills, some real mileage and participate in a great project so take your pick:
+If you are a student, please ask your teachers, chances are you can even use most of the work you'll do in [Bitrig](http://www.bitrig.org/) for your school credits too as long as it is not trivial and can be quantified and presented, these are also good opportunities to aquire skills, some real mileage and participate in a great project so take your pick:
 
 ## Projects
 
