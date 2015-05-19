@@ -1,6 +1,6 @@
 [Bitrig](http://www.bitrig.org) is looking for developers to join its team.
 
-We provide mentoring and great projects to work on.
+We provide mentoring and great [projects] (https://github.com/bitrig/bitrig/wiki/Roadmap) to work on if you want to contribute, but we also have mentored projects, see below.
 
 
 ## Developers
