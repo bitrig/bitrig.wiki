@@ -1,6 +1,6 @@
 [Bitrig](http://www.bitrig.org) is looking for developers to join its team.
 
-We provide mentoring and have many great projects to work on.
+We provide mentoring and great projects to work on.
 
 
 ## Developers
