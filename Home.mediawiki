@@ -8,10 +8,9 @@ To learn more please read the [[FAQ]] or visit us on [[IRC]].
 
 == Current version ==
 
-We are in the process of getting our first public release ready.
-Please be patient and check back often to see where we are at.
-The plan is to have something available for public consumption soon.
-We currently do have [[snapshots]] available.
+Our first release, Bitrig 1.0, is available on our website.
+We always do have current [[snapshots]] of our development
+tree available.
 
 If you are interested in hacking on an OS please come talk to us on [[IRC]].
 We hang out at #bitrig on irc.oftc.net.
