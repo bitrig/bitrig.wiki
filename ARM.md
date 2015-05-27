@@ -6,4 +6,5 @@ level of support for it.
 
 | kernel | miniroot| boot | usb | sd card | emmc | audio | video | ethernet | other |
 |--------|---------|------|-----|---------|------|-------|-------|----------|-------|
-| EXYNOS | beagle  | :heavy_check_mark: (slow?)|:heavy_check_mark: | ? | NA | NO | :heavy_check_mark: | NA |
+| EXYNOS | beagle  | :heavy_check_mark:| ? | :heavy_check_mark:
+(slow?) | ? | NA | NO | :heavy_check_mark: | NA |
