@@ -6,9 +6,11 @@ level of support for it.
 
 ## BeagleBone Black
 
+| Item | Status |
+|-|-|
 | kernel | OMAP |
 | miniroot |beagle |
-| boot | :heavy_check_mark:|
+| boot | :heavy_check_mark: |
 | usb | ? |
 | sd card | :heavy_check_mark: (slow?) |
 | emmc | ? |
