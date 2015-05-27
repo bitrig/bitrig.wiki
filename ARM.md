@@ -7,7 +7,7 @@ level of support for it.
 ## BeagleBone Black
 
 | Item | Status |
-|-|-|
+|------|--------|
 | kernel | OMAP |
 | miniroot |beagle |
 | boot | :heavy_check_mark: |
