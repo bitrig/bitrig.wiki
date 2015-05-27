@@ -2,11 +2,13 @@ There is a variety of ARM hardware available.  This page is an attempt
 to list the hardware that has been tested with Bitrig and the current
 level of support for it.
 
+## This page is still a work in progress and is missing most things we support
+
 ## BeagleBone Black
 
 | kernel | miniroot| boot | usb | sd card | emmc | audio | video | ethernet | other |
 |--------|---------|------|-----|---------|------|-------|-------|----------|-------|
-| EXYNOS | beagle  | :heavy_check_mark:| ? | :heavy_check_mark: (slow?) | ? | NA | NO | :heavy_check_mark: | NA |
+| OMAP | beagle  | :heavy_check_mark:| ? | :heavy_check_mark: (slow?) | ? | NA | NO | :heavy_check_mark: | NA |
 
 ## Raspberry Pi (A, A+, B, B+, CM)
 
