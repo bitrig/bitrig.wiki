@@ -12,7 +12,7 @@ level of support for it.
 
 Unsupported.  Bitrig does not support chips below ARM7
 
-## Raspberry PI 2 B
+## Raspberry Pi 2 B
 
 | kernel | miniroot| boot | usb | sd card | emmc | audio | video | ethernet | other |
 |--------|---------|------|-----|---------|------|-------|-------|----------|-------|
