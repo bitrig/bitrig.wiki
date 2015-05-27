@@ -6,9 +6,16 @@ level of support for it.
 
 ## BeagleBone Black
 
-| kernel | miniroot| boot | usb | sd card | emmc | audio | video | ethernet | other |
-|--------|---------|------|-----|---------|------|-------|-------|----------|-------|
-| OMAP | beagle  | :heavy_check_mark:| ? | :heavy_check_mark: (slow?) | ? | NA | NO | :heavy_check_mark: | NA |
+| kernel | OMAP |
+| miniroot |beagle |
+| boot | :heavy_check_mark:|
+| usb | ? |
+| sd card | :heavy_check_mark: (slow?) |
+| emmc | ? |
+| audio | NA |
+| video | no |
+| ethernet | :heavy_check_mark: |
+| other | NA |
 
 ## Raspberry Pi (A, A+, B, B+, CM)
 
