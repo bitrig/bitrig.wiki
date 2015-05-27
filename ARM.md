@@ -7,3 +7,13 @@ level of support for it.
 | kernel | miniroot| boot | usb | sd card | emmc | audio | video | ethernet | other |
 |--------|---------|------|-----|---------|------|-------|-------|----------|-------|
 | EXYNOS | beagle  | :heavy_check_mark:| ? | :heavy_check_mark: (slow?) | ? | NA | NO | :heavy_check_mark: | NA |
+
+## Raspberry Pi (A, A+, B, B+, CM)
+
+Unsupported.  Bitrig does not support chips below ARM7
+
+## Raspberry PI 2 B
+
+| kernel | miniroot| boot | usb | sd card | emmc | audio | video | ethernet | other |
+|--------|---------|------|-----|---------|------|-------|-------|----------|-------|
+
