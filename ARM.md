@@ -19,11 +19,9 @@ level of support for it.
 | ethernet | :heavy_check_mark: |
 | other | NA |
 
-## Raspberry Pi (A, A+, B, B+, CM)
-
-Unsupported.  Bitrig does not support chips below ARM7
-
 ## Raspberry Pi 2 B
+
+Earlier Raspberry pi models (A, A+, B, B+, CM) are unsupported.
 
 | kernel | miniroot| boot | usb | sd card | emmc | audio | video | ethernet | other |
 |--------|---------|------|-----|---------|------|-------|-------|----------|-------|
