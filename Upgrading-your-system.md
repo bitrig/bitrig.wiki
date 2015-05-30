@@ -4,7 +4,7 @@ The following steps much be accomplished in sequential order
 
 ## 1) Compiling and installing the kernel
 
-> cd /sys/arch/``uname -m``/conf
+> cd /sys/arch/'`'uname -m``/conf
 >
 > config GENERIC
 >
