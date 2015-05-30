@@ -60,7 +60,7 @@ The following commands will update the system world excluding `/etc` `/bsd` and 
 
 ## 4) Compiling and install xenocara
 
-If you are running Xorg then you will need to also upgrade XENOCARA.
+If you are running Xorg then you will need to also upgrade Xenocara.
 
 > cd /usr/xenocara
 >
