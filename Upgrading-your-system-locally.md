@@ -16,9 +16,7 @@ The following steps much be accomplished in sequential order
 >
 > make install
 
-At this point you want to reboot once by issuing  :
-
-> shutdown -r now 
+At this point you want to reboot once by issuing `shutdown -r now` 
 
 ## 2) Compiling and installing the world
 
