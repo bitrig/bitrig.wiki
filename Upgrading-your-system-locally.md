@@ -2,7 +2,7 @@
 
 If you want to follow Bitrig leading edge code on your machine
 
-The following steps much be accomplished in sequential order.
+The following steps have to be performed in sequential order described below. Please read carefully the instructions before starting.
 
 ## 1) Update your local sources
 
