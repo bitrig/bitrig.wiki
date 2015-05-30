@@ -24,9 +24,8 @@ At this point you want to reboot once by issuing  :
 
 The following commands will update the system excluding /etc /bsd , and will create the installation sets
 
-If /usr/snap does not exist then create it
+If `/usr/snap` does not exist then create it using the following command `mkdir -p /usr/snap` then :
 
-> mkdir -p /usr/snap
 >
 > cd /usr/src
 >
