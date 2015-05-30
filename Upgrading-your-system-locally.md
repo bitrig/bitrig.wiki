@@ -12,7 +12,12 @@ The following steps much be accomplished in sequential order.
 >
 > git clone https://github.com/bitrig/bitrig.git . 
 
-The `git clone` command is to be used only the first time you need the sources subsequently you will only need to issue `cd /usr/src && git pull` to keep up to date.
+The `git clone` command is to be used only the first time you need the sources subsequently to keep up to date you will only need to issue the following commands:
+
+> cd /usr/src
+> 
+> git pull
+
 
 ### Xenocara sources
 
@@ -20,7 +25,11 @@ The `git clone` command is to be used only the first time you need the sources s
 > 
 > git clone https://github.com/bitrig/bitrig-xenocara.git .
 
-The `git clone` command is to be used only the first time you need the sources subsequently you will only need to issue `cd /usr/src && git pull` to keep up to date.
+The `git clone` command is to be used only the first time you need the sources subsequently to keep up to date you will only need to issue the following commands:
+
+> cd /usr/xenocara 
+> 
+> git pull
 
 ## 2) Compiling and installing the Kernel
 
