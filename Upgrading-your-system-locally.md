@@ -42,6 +42,8 @@ If you are running Xorg then you will need to also upgrade XENOCARA.
 >
 > make -j$(sysctl hw.ncpu | cut -d= -f2) snap
 
+## Alternative commands 
+
 Alternatively if you do not want to create the installation sets use 
 
 in the above instructions instead of 
