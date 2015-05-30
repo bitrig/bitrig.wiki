@@ -34,4 +34,4 @@ The following commands will update the system excluding /etc /bsd , and will cre
 
 # To upgrade and merge your /etc with any new changes after that run :
 
-sysmerge
+> sysmerge
