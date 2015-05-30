@@ -47,7 +47,7 @@ The `git clone` command is to be used only the first time you need the sources s
 
 At this point you want to reboot once by issuing `shutdown -r now` command.
 
-## 3) Compiling and installing `World`
+## 3) Compiling and installing the World
 
 The following commands will update the system world excluding `/etc` `/bsd` and will create the installation sets. If `/usr/snap` does not exist then create it using the following command `mkdir -p /usr/snap` then :
 
