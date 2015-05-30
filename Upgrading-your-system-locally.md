@@ -42,7 +42,7 @@ If you are running Xorg then you will need to also upgrade XENOCARA.
 >
 > make -j$(sysctl hw.ncpu | cut -d= -f2) snap
 
-## Alternative commands 
+## Alternative way
 
 Alternatively if you do not want to create the installation sets use in the above instructions steps 2) and 3) instead of 
 
@@ -51,6 +51,8 @@ Alternatively if you do not want to create the installation sets use in the abov
 use 
 
 > make buildworld
+
+Please note that `make buildworld` does not need a /usr/snap directory since no installations sets will be created.
 
 # Merging and upgrading /etc content
 
