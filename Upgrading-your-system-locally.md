@@ -1,6 +1,6 @@
 # Upgrading system locally from source.
 
-If you want to follow Bitrig leading edge code on your machine
+These instruction will help you follow the leading edge Bitrig code on your machine.
 
 The following steps have to be performed in sequential order described below. Please read carefully the instructions before starting.
 
