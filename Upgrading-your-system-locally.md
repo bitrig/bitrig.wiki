@@ -43,7 +43,7 @@ The `git clone` command is to be used only the first time you need the sources s
 >
 > make install
 
-At this point you want to reboot once by issuing `shutdown -r now` command.
+At this point you want to reboot once by issuing `shutdown -r now` command before continuing with the rest of these instructions.
 
 ## 3) Compiling and installing the World
 
