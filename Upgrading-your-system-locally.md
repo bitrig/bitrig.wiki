@@ -47,7 +47,7 @@ The `git clone` command is to be used only the first time you need the sources s
 
 At this point you want to reboot once by issuing `shutdown -r now` command.
 
-## 3) Compiling and installing the world
+## 3) Compiling and installing `World`
 
 The following commands will update the system world excluding `/etc` `/bsd` and will create the installation sets. If `/usr/snap` does not exist then create it using the following command `mkdir -p /usr/snap` then :
 
@@ -58,7 +58,7 @@ The following commands will update the system world excluding `/etc` `/bsd` and 
 >
 > make -j $(sysctl hw.ncpu | cut -d= -f2) snap
 
-## 4) Compiling and install xenocara
+## 4) Compiling and installing Xenocara
 
 If you are running Xorg then you will need to also upgrade Xenocara.
 
