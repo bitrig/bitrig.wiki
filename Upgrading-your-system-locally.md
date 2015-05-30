@@ -61,6 +61,6 @@ If you are running Xorg then you will need to also upgrade XENOCARA.
 
 Alternatively if you do not want to create the installation sets use in the above instructions steps `3)` and `4)` instead of `make snap` use `make buildworld`. Please note that `make buildworld` does not need a `/usr/snap` directory since no installations sets will be created.
 
-# Merging and upgrading /etc content
+## 5) Merging and upgrading /etc content
 
 To upgrade and merge your /etc with any new changes issue the `sysmerge` command and follow the instructions.
