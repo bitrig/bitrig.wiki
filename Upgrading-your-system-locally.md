@@ -47,6 +47,4 @@ Alternatively if you do not want to create the installation sets use in the abov
 
 # Merging and upgrading /etc content
 
-To upgrade and merge your /etc with any new changes
-
-> sysmerge
+To upgrade and merge your /etc with any new changes issue the `sysmerge` command and follow the instructions.
