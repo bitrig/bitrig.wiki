@@ -1,10 +1,10 @@
-h1. Upgrading system locally from source.
+## Upgrading system locally from source.
 
 These instruction will help you follow the bleeding edge Bitrig `master` code on your machine. The following steps have to be performed in sequential order described below. Please read carefully the instructions before starting.
 
-h2. 1) Update your local sources
+## 1) Update your local sources
 
-h3. System sources
+### System sources
 
 > cd /usr/src
 >
@@ -17,7 +17,7 @@ The `git clone` command is to be used only the first time you need the sources s
 > git pull
 
 
-h3. Xenocara sources
+### Xenocara sources
 
 > cd /usr/xenocara
 > 
@@ -29,7 +29,7 @@ The `git clone` command is to be used only the first time you need the sources s
 > 
 > git pull
 
-h2. 2) Compiling and installing the Kernel
+## 2) Compiling and installing the Kernel
 
 > cd /sys/arch/$(uname -m)/conf
 >
