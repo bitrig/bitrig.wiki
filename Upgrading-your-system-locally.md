@@ -37,7 +37,7 @@ If you are running Xorg then you will need to also upgrade XENOCARA.
 
 > cd /usr/xenocara
 >
-> make -j$(sysctl hw.ncpu | cut -d= -f2) snap
+> make -j $(sysctl hw.ncpu | cut -d= -f2) snap
 
 ## Alternative way
 
