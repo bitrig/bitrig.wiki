@@ -25,6 +25,7 @@ At this point you want to reboot once by issuing  :
 The following commands will update the system excluding /etc /bsd , and will create the installation sets
 
 > cd /usr/src
+> 
 > make snap 
 
 # The following command will just upgrade your system locally without creating the installation sets:
