@@ -44,9 +44,7 @@ If you are running Xorg then you will need to also upgrade XENOCARA.
 
 ## Alternative commands 
 
-Alternatively if you do not want to create the installation sets use 
-
-in the above instructions instead of 
+Alternatively if you do not want to create the installation sets use in the above instructions steps 2) and 3) instead of 
 
 > make snap 
 
