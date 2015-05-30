@@ -74,9 +74,9 @@ To upgrade and merge your /etc with any new changes issue the `sysmerge` command
 
 ## Finding the sets
 
-If you have used the `make snap` type command above , installations sets have been created in /usr/snap/ARCH
+If you have used the `make snap` type command above , installations sets have been created in /usr/snap/ARCH as such to go in that location use following command 
 
-cd /usr/snap/$(uname -m)
+> cd /usr/snap/$(uname -m)
 
 The sets are in the directory `release` for the system and `xrelease` for xenocara
 
