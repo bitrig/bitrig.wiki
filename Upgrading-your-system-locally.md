@@ -1,8 +1,8 @@
 # Upgrading your system locally
 
-The following steps much be accomplished in sequential order
+The following steps much be accomplished in sequential order.
 
-## 1) Compiling and installing the kernel
+## 1) Compiling and installing the Kernel
 
 > cd /sys/arch/$(uname -m)/conf
 >
@@ -16,13 +16,11 @@ The following steps much be accomplished in sequential order
 >
 > make install
 
-At this point you want to reboot once by issuing `shutdown -r now` 
+At this point you want to reboot once by issuing `shutdown -r now` command.
 
 ## 2) Compiling and installing the world
 
-The following commands will update the system excluding /etc /bsd , and will create the installation sets
-
-If `/usr/snap` does not exist then create it using the following command `mkdir -p /usr/snap` then :
+The following commands will update the system world excluding `/etc` `/bsd` and will create the installation sets. If `/usr/snap` does not exist then create it using the following command `mkdir -p /usr/snap` then :
 
 >
 > cd /usr/src
