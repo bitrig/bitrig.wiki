@@ -1,8 +1,25 @@
-# Upgrading your system locally
+# Upgrading system locally from source.
+
+If you want to follow Bitrig leading edge code on your machine
 
 The following steps much be accomplished in sequential order.
 
-## 1) Compiling and installing the Kernel
+## 1) Update your local sources
+
+### System sources
+
+> cd /usr/src
+>
+> git clone https://github.com/bitrig/bitrig.git . 
+
+### Xenocara sources
+
+> cd /usr/xenocara
+> 
+> git clone https://github.com/bitrig/bitrig-xenocara.git .
+
+
+## 2) Compiling and installing the Kernel
 
 > cd /sys/arch/$(uname -m)/conf
 >
@@ -18,7 +35,7 @@ The following steps much be accomplished in sequential order.
 
 At this point you want to reboot once by issuing `shutdown -r now` command.
 
-## 2) Compiling and installing the world
+## 3) Compiling and installing the world
 
 The following commands will update the system world excluding `/etc` `/bsd` and will create the installation sets. If `/usr/snap` does not exist then create it using the following command `mkdir -p /usr/snap` then :
 
@@ -29,7 +46,7 @@ The following commands will update the system world excluding `/etc` `/bsd` and 
 >
 > make -j $(sysctl hw.ncpu | cut -d= -f2) snap
 
-## 3) Compiling and install xenocara
+## 4) Compiling and install xenocara
 
 If you are running Xorg then you will need to also upgrade XENOCARA.
 
@@ -39,7 +56,7 @@ If you are running Xorg then you will need to also upgrade XENOCARA.
 
 ## Alternative way
 
-Alternatively if you do not want to create the installation sets use in the above instructions steps `2)` and `3)` instead of `make snap` use `make buildworld`. Please note that `make buildworld` does not need a `/usr/snap` directory since no installations sets will be created.
+Alternatively if you do not want to create the installation sets use in the above instructions steps `3)` and `4)` instead of `make snap` use `make buildworld`. Please note that `make buildworld` does not need a `/usr/snap` directory since no installations sets will be created.
 
 # Merging and upgrading /etc content
 
