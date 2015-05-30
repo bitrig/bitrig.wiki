@@ -5,10 +5,15 @@ The following steps much be accomplished in sequential order
 ## 1) Compiling and installing the kernel
 
 > cd /sys/arch/`uname -m`/conf
+>
 > config GENERIC
+>
 > cd ../compile/GENERIC
+>
 > make clean
+>
 > make -j`sysctl hw.ncpu|cut -d= -f2`
+>
 > make install
 
 At this point you want to reboot once by issuing  :
