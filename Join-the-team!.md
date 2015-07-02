@@ -27,7 +27,7 @@ In coordination with: [Adrian Chadd](https://wiki.freebsd.org/AdrianChadd) from 
 
 ### Project Number #2:
 
-Creation of a Bluetooth stack supporting 4.0 (BLE aka Bluetooth Smart).You'll be given bluetooth hardware to work with.Some code is available in the [NetBSD](http://www.netbsd.org) and some explanations at https://www.netbsd.org/docs/guide/en/chap-bluetooth.html as well as [Bluetooth SIG](http://bluetooth.org) .
+Creation of a Bluetooth stack supporting 4.0 BLE (Bluetooth Low Energy) aka Bluetooth Smart).You'll be given bluetooth hardware to work with.Some code is available in the [NetBSD](http://www.netbsd.org) and some explanations at https://www.netbsd.org/docs/guide/en/chap-bluetooth.html as well as [Bluetooth SIG](http://bluetooth.org) .
 
 You'll have to make sure that the stack runs on amd64, armv7, armv8
 
