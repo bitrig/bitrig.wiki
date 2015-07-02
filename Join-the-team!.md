@@ -17,6 +17,8 @@ If you are a student, please ask your teachers, chances are you can even use mos
 * Importing of FreeBSD 802.11 stack into Bitrig code base
 * 802.11n FreeBSD driver imports
 
+You'll to make sure that the stack runs on amd64, armv7, armv8
+
 ### Mentors: 
 - Marco Peereboom 
 - Patrick Wild 
@@ -29,6 +31,8 @@ Creation of a Bluetooth stack supporting 4.0 (BLE aka Bluetooth Smart).
 You'll be mostly on your own.
 
 You'll be given bluetooth hardware to work with.
+
+You'll to make sure that the stack runs on amd64, armv7, armv8
 
 ### Mentors 
 - John C Vernaleo
