@@ -30,7 +30,7 @@ In coordination with: [Adrian Chadd](https://wiki.freebsd.org/AdrianChadd) from 
 Creation of a Bluetooth stack supporting 4.0 (BLE aka Bluetooth Smart).
 You'll be mostly on your own.You'll be given bluetooth hardware to work with.
 
-Some code is available in [the NetBSD project](http://www.netbsd.org) and some explanations at https://www.netbsd.org/docs/guide/en/chap-bluetooth.html as well as [Bluetooth SIG](http://bluetooth.org) .
+Some code is available in the [NetBSD] project (http://www.netbsd.org) and some explanations at https://www.netbsd.org/docs/guide/en/chap-bluetooth.html as well as [Bluetooth SIG](http://bluetooth.org) .
 
 You'll to make sure that the stack runs on amd64, armv7, armv8
 
