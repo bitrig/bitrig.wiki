@@ -23,6 +23,17 @@ If you are a student, please ask your teachers, chances are you can even use mos
 
 In coordination with: [Adrian Chadd](https://wiki.freebsd.org/AdrianChadd) from the [FreeBSD Project](http://www.freebsd.org/) in order to leverage a common code base between FreeBSD , DragonFlyBSD and Bitrig
 
+### Project Number #2:
+
+Creation of a Bluetooth stack supporting 4.0 (BLE aka Bluetooth Smart).
+You'll be mostly on your own.
+
+You'll be given bluetooth hardware to work with.
+
+### Mentors 
+- John C Vernaleo
+- Patrick Wild
+
 ## Contacting the team
 
 If you have questions concerning the existing projects you can contact the team at: bitrig@bitrig.org or join us on [IRC](https://github.com/bitrig/bitrig/wiki/Irc):
