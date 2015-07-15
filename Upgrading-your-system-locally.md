@@ -6,7 +6,8 @@ These instruction will help you follow the bleeding edge Bitrig `master` code on
 
 If you are upgrade from bitrig-1.0 then you must do the following prior to starting the upgrade process
 
-> rm -r /var/tmp
+> rm -r /var/tmp 
+
 > ln -sf /tmp /var/tmp
 
 ## 1) Update your local sources
