@@ -34,12 +34,12 @@
 | Completed
 |-
 | Port [http://code.google.com/p/address-sanitizer/ address-sanitizer] to Bitrig
-| Adds additional protection for built-in compiler functions
-| Part of compiler-rt
+| Adds additional protection for built-in compiler functions. Part of compiler-rt
+| TBD
 |-
 | Port [http://sourceforge.net/apps/trac/elftoolchain/ elftoolchain] to Bitrig
 | Replace old GNU tools
-|
+| TBD
 |-
 | <del>[http://www.netbsd.org/docs/puffs/ FUSE/puffs] support</del>
 | <del>Add kernel and user space pieces to support FUSE functionality.</del>
@@ -77,5 +77,5 @@
 |-
 | PIE armv7/armv8
 | Implement PIE in Bitrig/arm
-| WIP
+| In Progress
 |}
