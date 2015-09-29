@@ -12,8 +12,7 @@
 | In progress, we're nearly there, but there are some cache coherency problems
 |-
 | [https://github.com/bitrig/bitrig/issues/11 Fine grained MP]
-| Get rid of biglock
-| Branch smpns. 
+| Get rid of biglock, Branch smpns. 
 | We replaced IPL levels with critical section, run interrupt handler in threads. 
 | Biglock is now a turnstile exclusive lock.
 | In Progress
