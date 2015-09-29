@@ -17,15 +17,17 @@
 |-
 | [https://github.com/bitrig/bitrig/issues/13 Virtualization support]
 | Add kernel and user space changes to support hardware virtualization
+| TBD
 |
 |-
 | [https://github.com/bitrig/bitrig/issues/10 EFI support]
 | Implement EFI boot support
+| TBD
 |
 |-
 | Support latest GNU binutils ld
-| Port latest GNU binutils ld in order to get things like gold and LTO
-| Basically done but not flipped yet as we need to re-enable w^x
+| Port latest GNU binutils ld in order to get things like gold and LTO, basically done but not flipped yet as we need to re-enable w^x
+| In Progress
 |-
 | <del>Port [http://libcxx.llvm.org libc++] to Bitrig</del>
 | <del>In order to remove need for libstdc++</del>
