@@ -13,9 +13,10 @@
 |-
 | [https://github.com/bitrig/bitrig/issues/11 Fine grained MP]
 | Get rid of biglock
-| In progress, branch smpns. We replaced IPL levels with critical 
-| section, run interrupt handler in threads. 
+| Branch smpns. 
+| We replaced IPL levels with critical section, run interrupt handler in threads. 
 | Biglock is now a turnstile exclusive lock.
+| In Progress
 |-
 | [https://github.com/bitrig/bitrig/issues/13 Virtualization support]
 | Add kernel and user space changes to support hardware virtualization
