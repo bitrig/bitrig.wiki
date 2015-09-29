@@ -64,15 +64,16 @@
 | Completed
 |-
 | <del>pivot_root</del>
-| <del>Implement pivot_root in Bitrig, A presentation of pivot_root can be found at : 
-http://bit.ly/1ELdSz4 and a video of this presentation at https://www.youtube.com/watch?v=6itw0i2OHwM </del>
+| <del> Implement pivot_root in Bitrig, A presentation of pivot_root can be found at : 
+| http://bit.ly/1ELdSz4 and a video of this presentation at 
+| https://www.youtube.com/watch?v=6itw0i2OHwM </del>
 | Completed
 |-
 | <del>PIE amd64</del>
 | Impletement PIE in Bitrig/amd64
 | Completed
 |-
-| <del>PIE armv7/armv8</del>
+| PIE armv7/armv8
 | Implement PIE in Bitrig/arm
 | WIP
 |}
