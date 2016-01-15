@@ -1,6 +1,6 @@
 # Bitrig/arm64 (ARMv8 (AARCH64))
 
-At the moment Bitrig/arm64 runs in qemu. If you want to help with its development either by testing the already existing binaries or by contributing code please follow the instructions below
+At the moment Bitrig/arm64 runs in qemu in single CPU mode. If you want to help with its development either by testing the already existing binaries or by contributing code please follow the instructions below
 
 ## Sets location
 
