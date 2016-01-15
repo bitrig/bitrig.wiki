@@ -19,8 +19,8 @@ qemu-system-aarch64 -nographic  -M virt  -s  -cpu cortex-a57  -m 1024M  -kernel 
 
 qemu-img create -f qcow2 disk-img.raw 4G
 
-NOTE: this uses snapshot and the kernel does not reboot cleanly yet
-so it is necessary to stop the simulator to the qemu prompt
-and then run 'commit myblk0' to save the disk contents.
+NOTE: this uses snapshot and the kernel does not reboot cleanly yet so it is necessary to stop the simulator to the qemu prompt and then run 'commit myblk0' to save the disk contents.
+
+## Escaping to qemu prompt
 
 To get the qemu prompt type '^Ac'
