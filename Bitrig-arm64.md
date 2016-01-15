@@ -1,8 +1,16 @@
 # Bitrig/arm64 (ARMv8 (AARCH64))
 
-At the moment Bitrig/arm64 runs in qemu.
+At the moment Bitrig/arm64 runs in qemu. If you want to help with its development either by testing the already existing binaries or by contributing code please follow the instructions below
 
-If you want to help with its development you can follow the procedures below:
+## Sets location
+
+Statically (for now) pre-compiled sets from drahn@ you can follow the procedure below. 
+
+http://www.dalerahn.com/~drahn/bitrig/arm64/20160112/
+
+## Source code branch location
+
+https://github.com/bitrig/bitrig/tree/drahn_arm64
 
 ## Booting Bitrig/arm64 in qemu
 
