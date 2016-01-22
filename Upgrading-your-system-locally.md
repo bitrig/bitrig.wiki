@@ -47,7 +47,7 @@ The `git clone` command is to be used only the first time you need the sources s
 >
 > make clean
 >
-> make -j$(sysctl hw.ncpu|cut -d= -f2)
+> make -j$(sysctl -n hw.ncpu)
 >
 > make install
 
@@ -62,7 +62,7 @@ The following commands will update the system world excluding `/etc` `/bsd` and 
 >
 > make snap 
 >
-> make -j $(sysctl hw.ncpu | cut -d= -f2) snap
+> make -j $(sysctl -n hw.ncpu) snap
 
 ## 4) Compiling and installing Xenocara
 
@@ -70,7 +70,7 @@ If you are running Xorg then you will need to also upgrade Xenocara.
 
 > cd /usr/xenocara
 >
-> make -j $(sysctl hw.ncpu | cut -d= -f2) snap
+> make -j $(sysctl -n hw.ncpu) snap
 
 ## Alternative way
 
@@ -87,5 +87,3 @@ If you have used the `make snap` type command above, installations sets have bee
 > cd /usr/snap/$(uname -m)
 
 The sets are in the directory `release` for the system and `xrelease` for xenocara.
-
-
