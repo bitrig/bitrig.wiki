@@ -102,7 +102,7 @@ Welcome to Bitrig.
 
 # ls
 .Xdefaults .cshrc     .forward   .login     .profile
-#```
+#'''
 
                                                                                                          
 
