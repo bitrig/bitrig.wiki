@@ -2,10 +2,10 @@
 
 At the moment Bitrig/arm64 runs in qemu in single CPU mode. 
 
-> Copyright (c) 1982, 1986, 1989, 1991, 1993
->          The Regents of the University of California.  All rights reserved.
-> Copyright (c) 1995-2015 OpenBSD. All rights reserved.  http://www.OpenBSD.org
-> Copyright (c) 2012-2015 Bitrig. All rights reserved.  http://www.bitrig.org
+`Copyright (c) 1982, 1986, 1989, 1991, 1993`
+          `The Regents of the University of California.  All rights reserved.`
+`Copyright (c) 1995-2015 OpenBSD. All rights reserved.  http://www.OpenBSD.org`
+`Copyright (c) 2012-2015 Bitrig. All rights reserved.  http://www.bitrig.org`
 
 Bitrig 1.0-current (GENERIC) #3: Tue Jan 12 22:01:44 EST 2016
     root@speedy.dalerahn.com:/usr/src/sys/arch/arm64/compile/GENERIC
