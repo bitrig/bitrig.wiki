@@ -2,7 +2,7 @@
 
 At the moment Bitrig/arm64 runs in qemu in single CPU mode. 
 
-`Copyright (c) 1982, 1986, 1989, 1991, 1993
+Copyright (c) 1982, 1986, 1989, 1991, 1993
         The Regents of the University of California.  All rights reserved.
 Copyright (c) 1995-2015 OpenBSD. All rights reserved.  http://www.OpenBSD.org
 Copyright (c) 2012-2015 Bitrig. All rights reserved.  http://www.bitrig.org
@@ -49,8 +49,110 @@ virtio26 at fdt0: Virtio Unknown (0) Device
 virtio27 at fdt0: Virtio Unknown (0) Device
 virtio28 at fdt0: Virtio Unknown (0) Device
 virtio29 at fdt0: Virtio Unknown (0) Device
-virtio30 at fdt0: Virtio Block Device`
-                                                                                                       1,1           
+virtio30 at fdt0: Virtio Block Device
+vioblk0 at virtio30
+scsibus0 at vioblk0: 2 targets
+sd0 at scsibus0 targ 0 lun 0: <VirtIO, Block Device, > SCSI3 0/direct fixed
+sd0: 4096MB, 512 bytes/sector, 8388608 sectors
+virtio31 at fdt0: Virtio Network Device
+vio0 at virtio31: address 00:50:da:1e:6b:ab
+vscsi0 at root
+scsibus1 at vscsi0: 256 targets
+softraid0 at root
+scsibus2 at softraid0: 256 targets
+bootfile: sd0a:/bsd
+boot device: sd0
+root on sd0a swap on sd0b dump on sd0b
+WARNING: CHECK AND RESET THE DATE!
+Automatic boot in progress: starting file system checks.
+/dev/sd0a (5342793410d80861.a): file system is clean; not checking
+/dev/sd0e (5342793410d80861.e): file system is clean; not checking
+/dev/sd0d (5342793410d80861.d): file system is clean; not checking
+setting tty flags
+pf enabled
+starting network
+DHCPREQUEST on vio0 to 255.255.255.255
+DHCPACK from 10.0.2.2 (52:55:0a:00:02:02)
+bound to 10.0.2.15 -- renewal in 43200 seconds.
+openssl: generating isakmpd/iked RSA key... done.
+ssh-keygen: generating 4096-bit RSA host key...
+ssh-keygen: generating 521-bit ECDSA host key...
+ssh-keygen: generating new host keys: RSA1 DSA ED25519
+starting early daemons: syslogd pflogd ntpd.
+starting RPC daemons:.
+savecore: no core dump
+checking quotas: done.
+clearing /tmp
+kern.securelevel: 0 -> 1
+creating runtime link editor directory cache.
+preserving editor files.
+/etc/rc[498]: /usr/libexec/vi.recover: No such file or directory
+starting network daemons: sshd smtpd sndiod.
+/etc/rc: /etc/rc.firsttime.run[1]: /usr/sbin/fw_update: No such file or directory
+starting local daemons: cron.
+Tue Jan 12 22:22:13 EST 2016
+
+Bitrig/arm64 (arm64.my.domain) (console)
+
+login: root
+Password:
+Bitrig 1.0-current (GENERIC) #3: Tue Jan 12 22:01:44 EST 2016
+vioblk0 at virtio30
+scsibus0 at vioblk0: 2 targets
+sd0 at scsibus0 targ 0 lun 0: <VirtIO, Block Device, > SCSI3 0/direct fixed
+sd0: 4096MB, 512 bytes/sector, 8388608 sectors
+virtio31 at fdt0: Virtio Network Device
+vio0 at virtio31: address 00:50:da:1e:6b:ab
+vscsi0 at root
+scsibus1 at vscsi0: 256 targets
+softraid0 at root
+scsibus2 at softraid0: 256 targets
+bootfile: sd0a:/bsd
+boot device: sd0
+root on sd0a swap on sd0b dump on sd0b
+WARNING: CHECK AND RESET THE DATE!
+Automatic boot in progress: starting file system checks.
+/dev/sd0a (5342793410d80861.a): file system is clean; not checking
+/dev/sd0e (5342793410d80861.e): file system is clean; not checking
+/dev/sd0d (5342793410d80861.d): file system is clean; not checking
+setting tty flags
+pf enabled
+starting network
+DHCPREQUEST on vio0 to 255.255.255.255
+DHCPACK from 10.0.2.2 (52:55:0a:00:02:02)
+bound to 10.0.2.15 -- renewal in 43200 seconds.
+openssl: generating isakmpd/iked RSA key... done.
+ssh-keygen: generating 4096-bit RSA host key...
+ssh-keygen: generating 521-bit ECDSA host key...
+ssh-keygen: generating new host keys: RSA1 DSA ED25519
+starting early daemons: syslogd pflogd ntpd.
+starting RPC daemons:.
+savecore: no core dump
+checking quotas: done.
+clearing /tmp
+kern.securelevel: 0 -> 1
+creating runtime link editor directory cache.
+preserving editor files.
+/etc/rc[498]: /usr/libexec/vi.recover: No such file or directory
+starting network daemons: sshd smtpd sndiod.
+/etc/rc: /etc/rc.firsttime.run[1]: /usr/sbin/fw_update: No such file or directory
+starting local daemons: cron.
+Tue Jan 12 22:22:13 EST 2016
+
+Bitrig/arm64 (arm64.my.domain) (console)
+
+login: root
+Password:
+Bitrig 1.0-current (GENERIC) #3: Tue Jan 12 22:01:44 EST 2016
+
+Welcome to Bitrig.
+
+# ls
+.Xdefaults .cshrc     .forward   .login     .profile
+#
+
+> something
+                                                                                                             
 
 If you want to help with its development either by testing the already existing binaries or by contributing code please follow the instructions below
 
