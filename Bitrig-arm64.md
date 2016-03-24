@@ -126,17 +126,21 @@ qemu must be run on Bitrig/amd64
 
 ### to boot ramdisk
 
-`qemu-system-aarch64 -nographic  -M virt  -s  -cpu cortex-a57  -m 1024M  -kernel bsdrd.umg  -machine type=virt  -smp 1  -netdev user,id=mynet0  -device virtio-net-device,mac=00:50:da:1e:6b:ab,netdev=mynet0  -drive file=disk-img.raw,id=myblk0  -device virtio-blk-device,drive=myblk0  -snapshot -append tmpfsrd0a:/bsd`
-
+```
+qemu-system-aarch64 -nographic  -M virt  -s  -cpu cortex-a57  -m 1024M  -kernel bsdrd.umg  -machine type=virt  -smp 1  -netdev user,id=mynet0  -device virtio-net-device,mac=00:50:da:1e:6b:ab,netdev=mynet0  -drive file=disk-img.raw,id=myblk0  -device virtio-blk-device,drive=myblk0  -snapshot -append tmpfsrd0a:/bsd
+```
 ### to boot normal kernel (after installation)
 
-`qemu-system-aarch64 -nographic  -M virt  -s  -cpu cortex-a57  -m 1024M  -kernel bsd.umg  -machine type=virt  -smp 1  -netdev user,id=mynet0  -device virtio-net-device,mac=00:50:da:1e:6b:ab,netdev=mynet0  -drive file=disk-img.raw,id=myblk0  -device virtio-blk-device,drive=myblk0  -snapshot -append sd0a:/bsd`
+```
+qemu-system-aarch64 -nographic  -M virt  -s  -cpu cortex-a57  -m 1024M  -kernel bsd.umg  -machine type=virt  -smp 1  -netdev user,id=mynet0  -device virtio-net-device,mac=00:50:da:1e:6b:ab,netdev=mynet0  -drive file=disk-img.raw,id=myblk0  -device virtio-blk-device,drive=myblk0  -snapshot -append sd0a:/bsd
+```
 
 ## Setting up the disk for qemu
 
 to set up disk use qemu-img:
-
-`qemu-img create -f qcow2 disk-img.raw 4G`
+```
+qemu-img create -f qcow2 disk-img.raw 4G
+```
 
 NOTE: this uses snapshot and the kernel does not reboot cleanly yet so it is necessary to stop the simulator to the qemu prompt and then run 'commit myblk0' to save the disk contents.
 
