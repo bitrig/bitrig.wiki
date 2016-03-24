@@ -21,7 +21,6 @@ You'll have to make sure that the stack runs on amd64, armv7, armv8
 
 ### Mentors: 
 - Marco Peereboom 
-- Patrick Wild 
 
 In coordination with: [Adrian Chadd](https://wiki.freebsd.org/AdrianChadd) from the [FreeBSD Project](http://www.freebsd.org/) in order to leverage a common code base between FreeBSD , DragonFlyBSD and Bitrig
 
@@ -33,7 +32,6 @@ You'll have to make sure that the stack runs on amd64, armv7, armv8
 
 ### Mentors 
 - John C Vernaleo
-- Patrick Wild
 
 ## Contacting the team
 
