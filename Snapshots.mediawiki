@@ -2,7 +2,7 @@
 Snapshots are currently built from master branch sources, every week on Sunday (note that build machines are in GMT-5) and pushed to the mirrors on Mondays.  A weekly snapshot may not be available depending on issues encountered during the scheduled build.
 
 == Mirrors ==
-Currently, there are two mirrors serving snapshots via HTTP.
+Currently, there are 4 mirrors serving snapshots via HTTP(S) or FTP or RSYNC depending on the server
 
 ; Chicago, IL, USA
 [http://mirror2.us.bitrig.org/pub/bitrig/]
@@ -13,6 +13,12 @@ Currently, there are two mirrors serving snapshots via HTTP.
 
 ; Norway
 [http://bitrig.antarctica.no/]
+
+; Japan
+[http://mirror1.jp.bitrig.org/pub/bitrig/]
+[https://pub.allbsd.org/bitrig/]
+[ftp://ftp.allbsd.org/pub/bitrig/]
+[rsync://rsync.allbsd.org/bitrig-ftp/]
 
 === Mirror Hierarchy ===
 All Bitrig mirrors have the same hierarchy, with '''pub/bitrig/''' being the top level directory.
