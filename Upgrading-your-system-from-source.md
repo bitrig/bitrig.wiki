@@ -41,7 +41,7 @@ The `git clone` command is to be used only the first time you need the sources s
 
 ## 2) Compiling and installing the Kernel
 
-> cd sys/arch/$(uname -m)/conf
+> cd /usr/src/sys/arch/$(uname -m)/conf
 >
 > config GENERIC
 >
