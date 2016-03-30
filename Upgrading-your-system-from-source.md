@@ -18,7 +18,7 @@ If you are upgrade from bitrig-1.0 then you must do the following prior to start
 
 > cd /usr/src
 >
-> git clone https://github.com/bitrig/bitrig.git . 
+> git clone https://github.com/bitrig/bitrig.git  
 
 The `git clone` command is to be used only the first time you need the sources subsequently to keep up to date you will only need to issue the following commands:
 
