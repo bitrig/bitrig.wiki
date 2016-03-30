@@ -2,6 +2,10 @@
 
 These instruction will help you follow the bleeding edge Bitrig `master` code on your machine. The following steps have to be performed in sequential order described below. Please read carefully the instructions before starting.
 
+## Add user to wsrc
+
+Add your user to wsrc group
+
 ## Preparing when starting from 1.0
 
 If you are upgrade from bitrig-1.0 then you must do the following prior to starting the upgrade process
