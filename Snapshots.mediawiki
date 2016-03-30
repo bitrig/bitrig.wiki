@@ -15,10 +15,10 @@ Currently, there are 4 mirrors serving snapshots via HTTP(S) or FTP or RSYNC dep
 [http://bitrig.antarctica.no/]
 
 ; Japan
-[http://mirror1.jp.bitrig.org/pub/bitrig/]
-[https://pub.allbsd.org/bitrig/]
-[ftp://ftp.allbsd.org/pub/bitrig/]
-[rsync://rsync.allbsd.org/bitrig-ftp/]
+[http://mirror1.jp.bitrig.org/pub/bitrig/]<br>
+[https://pub.allbsd.org/bitrig/]<br>
+[ftp://ftp.allbsd.org/pub/bitrig/]<br>
+[rsync://rsync.allbsd.org/bitrig-ftp/]<br>
 
 === Mirror Hierarchy ===
 All Bitrig mirrors have the same hierarchy, with '''pub/bitrig/''' being the top level directory.
